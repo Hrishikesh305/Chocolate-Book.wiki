@@ -1,6 +1,4 @@
-Welcome to the Chocolate-Book wiki!<br>
-This wiki will contain information about the code structure and design principles.
-
+Welcome to the Chocolate-Book wiki!
 # Base guidelines
 - All identifiers should follow the camel case format
 - Code Repetition should always be avoided as much as possible
