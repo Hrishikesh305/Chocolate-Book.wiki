@@ -5,4 +5,4 @@ Welcome to the Chocolate-Book wiki!
 - The identifier names should describe its function
 - Functions in a JavaScript file should be organized.
 - A file that is too large should be split up into smaller ones.
-[Organization should be prioritized]
+(Organization should be prioritized)
